@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alessandronoto84.github.io/dermarketingmacher-website/sitemap-index.xml
+Sitemap: https://www.deinmarketingmacher.de/sitemap-index.xml
