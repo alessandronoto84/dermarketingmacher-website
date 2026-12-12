@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.deinmarketingmacher.de/sitemap-index.xml
